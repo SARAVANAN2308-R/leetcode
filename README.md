@@ -4,6 +4,7 @@
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0125-valid-palindrome](https://github.com/SARAVANAN2308-R/leetcode/tree/main/0125-valid-palindrome/) | Easy |
 | [0168-excel-sheet-column-title](https://github.com/SARAVANAN2308-R/leetcode/tree/main/0168-excel-sheet-column-title/) | Easy |
 | [0482-license-key-formatting](https://github.com/SARAVANAN2308-R/leetcode/tree/main/0482-license-key-formatting/) | Easy |
 | [0796-rotate-string](https://github.com/SARAVANAN2308-R/leetcode/tree/main/0796-rotate-string/) | Easy |
@@ -78,6 +79,7 @@
 | [0011-container-with-most-water](https://github.com/SARAVANAN2308-R/leetcode/tree/main/0011-container-with-most-water/) | Medium |
 | [0061-rotate-list](https://github.com/SARAVANAN2308-R/leetcode/tree/main/0061-rotate-list/) | Medium |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/SARAVANAN2308-R/leetcode/tree/main/0082-remove-duplicates-from-sorted-list-ii/) | Medium |
+| [0125-valid-palindrome](https://github.com/SARAVANAN2308-R/leetcode/tree/main/0125-valid-palindrome/) | Easy |
 | [2000-reverse-prefix-of-word](https://github.com/SARAVANAN2308-R/leetcode/tree/main/2000-reverse-prefix-of-word/) | Easy |
 ## Greedy
 | Problem Name | Difficulty |
